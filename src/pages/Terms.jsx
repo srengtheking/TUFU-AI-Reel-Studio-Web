@@ -1,3 +1,5 @@
+import { link } from "../link.js";
+
 export default function Terms() {
   return (
     <main className="wrap">
@@ -134,7 +136,7 @@ export default function Terms() {
         <h2>11. Stopping</h2>
         <p>
           You can stop at any time. Disconnect your accounts and delete the
-          software and its data. See <a href="/data-deletion">Delete my data</a>
+          software and its data. See <a href={link("/data-deletion")}>Delete my data</a>
           .
         </p>
         <h2>12. Changes</h2>

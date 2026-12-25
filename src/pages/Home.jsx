@@ -1,3 +1,5 @@
+import { link } from "../link.js";
+
 export default function Home() {
   return (
     <main>
@@ -21,7 +23,7 @@ export default function Home() {
         </div>
         <div className="shot">
           <img
-            src="/dashboard.webp"
+            src={link("/dashboard.webp")}
             width="1440"
             height="840"
             alt="The studio dashboard, with finished videos, videos waiting for approval, and a form to create a new reel"
@@ -92,7 +94,7 @@ export default function Home() {
           </ol>
           <div className="shot">
             <img
-              src="/approval.webp"
+              src={link("/approval.webp")}
               width="1192"
               height="370"
               loading="lazy"
@@ -137,7 +139,7 @@ export default function Home() {
           <p>
             There is no TUFU server that stores your videos or accounts. A video
             leaves your PC only when you post it. Some optional features send
-            text to an online service. The <a href="/privacy">Privacy Policy</a>{" "}
+            text to an online service. The <a href={link("/privacy")}>Privacy Policy</a>{" "}
             lists each one.
           </p>
         </div>

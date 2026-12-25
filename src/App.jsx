@@ -1,4 +1,5 @@
 import { find } from './routes.js'
+import { link } from './link.js'
 import './App.css'
 
 const CONTACT = 'https://github.com/srengtheking/TUFU-AI-Reel-Studio/issues'
@@ -15,13 +16,13 @@ function App({ path }) {
     <>
       <header>
         <div className="wrap">
-          <a className="brand" href="/">
-            <img src="/favicon.svg" alt="" width="34" height="34" />
+          <a className="brand" href={link("/")}>
+            <img src={link("/favicon.svg")} alt="" width="34" height="34" />
             TUFU AI Reel Studio
           </a>
           <nav aria-label="Main">
             {LINKS.map(([to, text]) => (
-              <a key={to} href={to} aria-current={to === path ? 'page' : undefined}>{text}</a>
+              <a key={to} href={link(to)} aria-current={to === path ? 'page' : undefined}>{text}</a>
             ))}
           </nav>
         </div>
@@ -31,7 +32,7 @@ function App({ path }) {
         <div className="wrap">
           <p>TUFU AI Reel Studio is an independent project. It is not made or endorsed by TikTok, Meta or Google.</p>
           <nav aria-label="Footer">
-            {LINKS.map(([to, text]) => <a key={to} href={to}>{text}</a>)}
+            {LINKS.map(([to, text]) => <a key={to} href={link(to)}>{text}</a>)}
             <a href={CONTACT}>Contact</a>
           </nav>
         </div>

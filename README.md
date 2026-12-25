@@ -1,6 +1,6 @@
 # TUFU AI Reel Studio website
 
-React (JSX) and Vite, hosted on Vercel. The text of each page is in `src/pages/`.
+React (JSX) and Vite, hosted on GitHub Pages: <https://srengtheking.github.io/TUFU-AI-Reel-Studio-Web/>. Every push to `main` publishes it. Vercel also works (`vercel.json`). The text of each page is in `src/pages/`.
 The build also writes the finished text into each page, so the TikTok and Facebook checkers can read it without JavaScript.
 
 | Setting | Page |

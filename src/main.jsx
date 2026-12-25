@@ -2,9 +2,10 @@ import { StrictMode } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import { currentPath } from './link.js'
 import { find } from './routes.js'
 
-const path = location.pathname.replace(/\/$/, '') || '/'
+const path = currentPath(location.pathname)
 const root = document.getElementById('root')
 const app = <StrictMode><App path={path} /></StrictMode>
 

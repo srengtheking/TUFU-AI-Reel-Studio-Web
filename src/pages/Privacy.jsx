@@ -1,3 +1,5 @@
+import { link } from "../link.js";
+
 export default function Privacy() {
   return (
     <main className="wrap">
@@ -163,7 +165,7 @@ export default function Privacy() {
           You can see, change and delete your data in the studio. You can also
           remove the studio’s access in your TikTok, Facebook or Google
           settings. Follow the steps on{" "}
-          <a href="/data-deletion">Delete my data</a>. We hold no copy, so there
+          <a href={link("/data-deletion")}>Delete my data</a>. We hold no copy, so there
           is nothing for us to delete on a server.
         </p>
         <p>
@@ -173,20 +175,18 @@ export default function Privacy() {
         <h2>8. This website</h2>
         <p>
           This website has no accounts, no ads, no tracking and no cookies set
-          by us. It is hosted by Vercel, which may process technical data, such
-          as your IP address, browser and the page address, to deliver and
-          protect the site. See the{" "}
-          <a href="https://vercel.com/legal/privacy-policy">
-            Vercel Privacy Policy
-          </a>
-          .
+          by us. It is hosted by GitHub Pages or Vercel. They may process
+          technical data, such as your IP address, browser and the page address,
+          to deliver and protect the site. See the privacy policies of{" "}
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>{" "}
+          and <a href="https://vercel.com/legal/privacy-policy">Vercel</a>.
         </p>
         <p>
           After you sign in on TikTok or Facebook, you may return to our{" "}
           <em>Finish connecting</em> page. Its address contains a short-lived
           code. The page shows it so that you can copy it into the studio on
           your computer. The page does not save it or send it to us, but it can
-          appear in Vercel’s technical logs. The code cannot be used without the
+          appear in the host’s technical logs. The code cannot be used without the
           app’s secret key, which is never on this website.
         </p>
         <h2>9. Children</h2>

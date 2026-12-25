@@ -6,7 +6,7 @@ import { routes } from './routes.js'
 
 const shell = readFileSync('dist/index.html', 'utf8')
 for (const [path, { title, description, hidden }] of Object.entries(routes)) {
-  const head = `<meta name="description" content="${description}" />${hidden ? '<meta name="robots" content="noindex" />' : ''}`
+  const head = `<meta name="description" content="${description}" />${hidden ? '<meta name="robots" content="noindex" /><meta name="referrer" content="no-referrer" />' : ''}`
   const page = shell
     .replace(/<title>.*?<\/title>/, () => `<title>${title}</title>`)
     .replace('<!--head-->', () => head)
