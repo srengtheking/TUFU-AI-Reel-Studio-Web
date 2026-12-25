@@ -1,16 +1,22 @@
-# React + Vite
+# TUFU AI Reel Studio website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React (JSX) and Vite, hosted on Vercel. The text of each page is in `src/pages/`.
+The build also writes the finished text into each page, so the TikTok and Facebook checkers can read it without JavaScript.
 
-Currently, two official plugins are available:
+| Setting | Page |
+|---|---|
+| Website URL | `/` |
+| Terms of Service URL | `/terms` |
+| Privacy Policy URL | `/privacy` |
+| User data deletion URL (Facebook) | `/data-deletion` |
+| Redirect URI (TikTok and Facebook) | `/connect` |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+TikTok URL verification: put the signature file TikTok gives you in `public/`, then deploy again.
 
-## React Compiler
+```powershell
+npm.cmd install
+npm.cmd run dev
+npm.cmd run build
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Never put app secrets, keys or tokens in this repository.
